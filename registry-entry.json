@@ -1,0 +1,8 @@
+{
+  "rich": {
+    "git": "https://github.com/FyzzX-999/cplus-rich.git",
+    "version": "0.4.0",
+    "commit": "GANTI_DENGAN_40_KARAKTER_DARI_git_rev-parse_HEAD",
+    "entry": "rich.cp"
+  }
+}
