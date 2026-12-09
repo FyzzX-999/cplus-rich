@@ -1,7 +1,7 @@
 {
   "rich": {
     "git": "https://github.com/FyzzX-999/cplus-rich.git",
-    "version": "0.4.0",
+    "version": "0.6.0",
     "commit": "3666e89f5a378ca201eaa71205609417f618ce03",
     "entry": "rich.cp"
   }
