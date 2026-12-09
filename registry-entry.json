@@ -2,7 +2,7 @@
   "rich": {
     "git": "https://github.com/FyzzX-999/cplus-rich.git",
     "version": "0.4.0",
-    "commit": "2acc6baa54a865e5c21167bcb2616436c23430a5",
+    "commit": "3666e89f5a378ca201eaa71205609417f618ce03",
     "entry": "rich.cp"
   }
 }
